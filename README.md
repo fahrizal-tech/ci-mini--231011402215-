@@ -1,5 +1,7 @@
 # Praktik Pertemuan 14 (contoh mini): pipeline CI tanpa instalasi paket
 
+[![CI](https://github.com/fahrizal-tech/ci-mini--231011402215-/actions/workflows/ci.yml/badge.svg)](https://github.com/fahrizal-tech/ci-mini--231011402215-/actions)
+
 Contoh paling sederhana untuk mencoba continuous testing dengan GitHub Actions.
 Tidak ada paket npm: test memakai test runner bawaan Node.js (`node:test`),
 sehingga pipeline selesai dalam sekitar satu menit dan bisa dikerjakan seluruhnya dari browser.
